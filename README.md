@@ -1,55 +1,54 @@
-# EstágioDev — Portal de Vagas de Estágio
+# EstágioDev — Portal demonstrativo de vagas de estágio
 
-O **EstágioDev** é um projeto web desenvolvido para simular uma plataforma de consulta a oportunidades de estágio na área de Tecnologia da Informação.
+O **EstágioDev** é um projeto Front-End que simula a experiência de um portal de oportunidades de estágio na área de Tecnologia da Informação. A aplicação reúne páginas de apresentação de vagas, cadastro e login demonstrativo, utilizando recursos do próprio navegador para armazenar dados de teste.
 
-A aplicação reúne funcionalidades de cadastro, login demonstrativo e apresentação de vagas, utilizando HTML, CSS e JavaScript para praticar conceitos fundamentais do desenvolvimento Front-End.
+O projeto foi desenvolvido com HTML, CSS e JavaScript para praticar construção de interfaces, formulários, manipulação do DOM, consumo de API e armazenamento local.
 
 ## Funcionalidades
 
-- Cadastro de usuários por formulário.
-- Consulta de endereço por CEP utilizando a API ViaCEP.
-- Validação básica dos campos e confirmação de senha.
+- Página inicial com apresentação de oportunidades e navegação.
+- Formulário de cadastro com campos de identificação e endereço.
+- Consulta de endereço a partir do CEP usando a API ViaCEP.
+- Validação básica de campos e confirmação de senha no formulário.
 - Tela de login demonstrativa.
-- Exibição do nome do usuário após o acesso.
-- Apresentação de oportunidades de estágio com links externos.
-- Armazenamento de dados no navegador por meio da Web Storage API (`localStorage`).
+- Exibição de informações do usuário nas páginas de acesso.
+- Persistência de informações de demonstração por meio de `localStorage`.
+- Páginas HTML separadas para os estados e áreas da experiência.
 
-## Tecnologias utilizadas
+> O projeto é uma demonstração de Front-End. As vagas apresentadas e o fluxo de autenticação não constituem um serviço real de recrutamento.
 
-| Tecnologia | Utilização |
+## Tecnologias e recursos
+
+| Tecnologia/recurso | Utilização |
 | --- | --- |
-| HTML5 | Estrutura e organização das páginas |
-| CSS3 | Estilização e responsividade |
-| JavaScript | Validações, interações e manipulação do DOM |
-| Bootstrap | Componentes e sistema de layout |
-| Bootstrap Icons | Ícones da interface |
+| HTML5 | Estrutura das páginas |
+| CSS3 | Estilização e adaptação visual |
+| JavaScript | Eventos, validações e manipulação do DOM |
+| Bootstrap | Componentes e layout utilizados na interface |
+| Bootstrap Icons | Ícones |
 | Google Fonts | Tipografia |
-| ViaCEP API | Consulta de endereços por CEP |
-| LocalStorage | Armazenamento local de dados demonstrativos |
+| ViaCEP | Consulta externa de endereço por CEP |
+| Web Storage API | Armazenamento local no navegador |
 
 ## Estrutura do projeto
 
 ```text
-site-estagio-LocalStorage-main/
-├── css/
-│   ├── cadastro.css
-│   ├── home.css
-│   ├── logado.css
-│   └── ...
-├── img/
-├── cadastro.html
-├── home.html
-├── login.html
-├── logado.html
+site-estagio-LocalStorage/
+├── css/              # Folhas de estilo das páginas
+├── img/              # Imagens e recursos visuais
+├── cadastro.html     # Formulário de cadastro
+├── home.html         # Página inicial
+├── login.html        # Tela de login
+├── logado.html       # Páginas da área após o acesso
 ├── logado2.html
 ├── logado3.html
-├── script.js
+├── script.js         # Eventos, validações e armazenamento
 └── README.md
 ```
 
 ## Como executar
 
-O projeto utiliza arquivos estáticos e pode ser executado localmente.
+O projeto utiliza arquivos estáticos e não exige instalação de dependências de backend.
 
 1. Clone o repositório:
 
@@ -57,34 +56,31 @@ O projeto utiliza arquivos estáticos e pode ser executado localmente.
    git clone https://github.com/IgorOliveira334/site-estagio-LocalStorage.git
    ```
 
-2. Acesse a pasta do projeto:
+2. Entre na pasta:
 
    ```bash
    cd site-estagio-LocalStorage
    ```
 
-3. Abra o arquivo `home.html` no navegador ou utilize uma extensão de servidor local, como o Live Server, no Visual Studio Code.
+3. Abra `home.html` no navegador. Para uma experiência de desenvolvimento mais prática, utilize um servidor local, como a extensão Live Server do Visual Studio Code.
 
-**Observação:** a consulta de CEP depende de conexão com a internet e da disponibilidade da API ViaCEP.
+A consulta de CEP exige conexão com a internet e depende da disponibilidade da API ViaCEP.
 
-## Armazenamento local e segurança
+## Armazenamento e segurança
 
-O projeto utiliza `localStorage` para armazenar dados demonstrativos diretamente no navegador. Essas informações ficam associadas ao navegador e ao dispositivo utilizados, não a um banco de dados remoto.
+As informações de demonstração são armazenadas no `localStorage` do navegador. Isso significa que os dados permanecem no navegador e no dispositivo em que foram gravados; não existe, neste fluxo, autenticação centralizada em um servidor ou banco de dados remoto.
 
-> **Aviso de segurança:** este projeto tem finalidade exclusivamente educacional. O armazenamento de senhas em `localStorage` não é adequado para autenticação real. Não utilize senhas reais nem dados pessoais sensíveis. Em aplicações de produção, a autenticação deve ser implementada por um backend, com armazenamento seguro de senhas e gerenciamento adequado de sessões.
+**Não utilize senhas reais ou informações pessoais sensíveis.** O armazenamento de senhas em `localStorage` não é apropriado para autenticação de produção. Uma aplicação real deve validar credenciais no servidor, armazenar senhas com hash seguro e implementar gerenciamento de sessão e proteção contra ataques comuns.
 
-## Objetivo do projeto
+## Conceitos praticados
 
-Praticar e desenvolver conhecimentos em:
-
-- Estruturação de páginas com HTML5.
-- Estilização e organização de layouts com CSS3.
-- Lógica de programação com JavaScript.
-- Manipulação do DOM.
+- Estruturação semântica com HTML.
+- Estilização e organização de páginas com CSS.
+- Eventos e manipulação do DOM com JavaScript.
 - Validação de formulários.
-- Consumo de APIs externas.
-- Armazenamento de informações no navegador.
-- Organização de arquivos e estrutura de projetos Front-End.
+- Consumo de uma API REST para consulta de CEP.
+- Persistência local com Web Storage API.
+- Organização de múltiplas páginas em um projeto Front-End.
 
 ## Autor
 
@@ -92,4 +88,4 @@ Praticar e desenvolver conhecimentos em:
 
 - [GitHub](https://github.com/IgorOliveira334)
 - [LinkedIn](https://www.linkedin.com/in/igor-oliveira-15b949320/)
-- [E-mail](mailto:igor.oliveira.7780@gmail.com)
+- [E-mail](mailto:igor.oliveira7780@gmail.com)
