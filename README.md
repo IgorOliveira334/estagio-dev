@@ -59,7 +59,7 @@ O projeto utiliza arquivos estáticos e não exige instalação de dependências
 2. Entre na pasta:
 
    ```bash
-   cd site-estagio-LocalStorage
+   cd site-estagio-LocalStorage/site-estagio-LocalStorage-main
    ```
 
 3. Abra `home.html` no navegador. Para uma experiência de desenvolvimento mais prática, utilize um servidor local, como a extensão Live Server do Visual Studio Code.
