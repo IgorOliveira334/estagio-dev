@@ -36,6 +36,7 @@ O projeto foi desenvolvido com HTML, CSS e JavaScript para praticar construção
 estagio-dev/
 ├── css/              # Folhas de estilo das páginas
 ├── img/              # Imagens e recursos visuais
+├── index.html        # Ponto de entrada para hospedagem estática
 ├── cadastro.html     # Formulário de cadastro
 ├── home.html         # Página inicial
 ├── login.html        # Tela de login
@@ -64,7 +65,17 @@ O projeto utiliza arquivos estáticos e não exige instalação de dependências
 
 3. Abra `index.html` no navegador (ou `home.html`). Para uma experiência de desenvolvimento mais prática, utilize um servidor local, como a extensão Live Server do Visual Studio Code.
 
-A consulta de CEP exige conexão com a internet e depende da disponibilidade da API ViaCEP.
+A consulta de CEP exige conexão com a internet e depende da disponibilidade da API ViaCEP. O arquivo `index.html` é o ponto de entrada recomendado para publicação estática.
+
+### Publicar com GitHub Pages
+
+1. Abra **Settings** do repositório no GitHub.
+2. Entre em **Pages**.
+3. Em **Build and deployment**, selecione **Deploy from a branch**.
+4. Escolha a branch `main` e a pasta `/ (root)` e salve.
+5. Aguarde a publicação e use o endereço informado na seção **Pages**.
+
+Como o projeto é estático, não é necessário configurar um comando de build.
 
 ## Armazenamento e segurança
 
