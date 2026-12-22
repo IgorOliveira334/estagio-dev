@@ -1,97 +1,86 @@
-# EstágioDev — Portal demonstrativo de vagas de estágio
+# EstágioDev — Portal demonstrativo de estágio em TI
 
-O **EstágioDev** é um projeto Front-End que simula a experiência de um portal de oportunidades de estágio na área de Tecnologia da Informação. A aplicação reúne páginas de apresentação de vagas, cadastro e login demonstrativo, utilizando recursos do próprio navegador para armazenar dados de teste.
+O **EstágioDev** é um projeto de portfólio Front-End que apresenta a experiência visual de um portal de oportunidades de estágio na área de Tecnologia da Informação.
 
-O projeto foi desenvolvido com HTML, CSS e JavaScript para praticar construção de interfaces, formulários, manipulação do DOM, consumo de API e armazenamento local.
+A proposta é demonstrar a construção de uma aplicação web com múltiplas páginas, navegação, formulários, validações e interação com JavaScript. As vagas e o fluxo de acesso são ilustrativos: o projeto não realiza recrutamento nem recebe candidaturas reais.
 
-## Funcionalidades
+## Objetivos do projeto
 
-- Página inicial com apresentação de oportunidades e navegação.
-- Formulário de cadastro com campos de identificação e endereço.
-- Consulta de endereço a partir do CEP usando a API ViaCEP.
-- Validação básica de campos e confirmação de senha no formulário.
-- Tela de login demonstrativa.
-- Exibição de informações do usuário nas páginas de acesso.
-- Persistência de informações de demonstração por meio de `localStorage`.
-- Páginas HTML separadas para os estados e áreas da experiência.
+- Construir uma interface clara e responsiva para desktop e dispositivos móveis.
+- Organizar a navegação entre página inicial, cadastro, login e área de oportunidades.
+- Praticar manipulação do DOM, eventos e validação de formulários.
+- Demonstrar persistência de dados no navegador.
+- Apresentar uma aplicação estática, simples de executar e revisar como projeto de portfólio.
 
-> O projeto é uma demonstração de Front-End. As vagas apresentadas e o fluxo de autenticação não constituem um serviço real de recrutamento.
+## Funcionalidades demonstrativas
+
+- Página inicial com apresentação do EstágioDev.
+- Cadastro de usuário com validação de campos e confirmação de senha.
+- Consulta de endereço pelo CEP usando a API ViaCEP.
+- Login simulado com dados armazenados no navegador.
+- Área de oportunidades com páginas de conteúdo ilustrativo.
+- Exibição do nome cadastrado e encerramento da sessão demonstrativa.
+
+> **Importante:** as oportunidades são fictícias e não há envio de currículos ou candidaturas. O cadastro e o login existem apenas para demonstrar interações de Front-End.
 
 ## Tecnologias e recursos
 
 | Tecnologia/recurso | Utilização |
 | --- | --- |
-| HTML5 | Estrutura das páginas |
-| CSS3 | Estilização e adaptação visual |
+| HTML5 | Estrutura e semântica das páginas |
+| CSS3 | Identidade visual, componentes e responsividade |
 | JavaScript | Eventos, validações e manipulação do DOM |
-| Bootstrap | Componentes e layout utilizados na interface |
-| Bootstrap Icons | Ícones |
+| Bootstrap 5 | Grid, componentes e adaptação de layout |
+| Bootstrap Icons | Ícones da interface |
 | Google Fonts | Tipografia |
-| ViaCEP | Consulta externa de endereço por CEP |
-| Web Storage API | Armazenamento local no navegador |
+| ViaCEP | Consulta de endereço pelo CEP |
+| Web Storage API | Persistência local dos dados de demonstração |
 
 ## Estrutura do projeto
 
 ```text
 estagio-dev/
-├── css/              # Folhas de estilo das páginas
+├── css/              # Estilos das páginas
 ├── img/              # Imagens e recursos visuais
-├── index.html        # Ponto de entrada para hospedagem estática
-├── cadastro.html     # Formulário de cadastro
+├── index.html        # Página inicial
 ├── home.html         # Página inicial
+├── cadastro.html     # Formulário de cadastro
 ├── login.html        # Tela de login
-├── logado.html       # Páginas da área após o acesso
+├── logado.html       # Área demonstrativa de oportunidades
 ├── logado2.html
 ├── logado3.html
-├── script.js         # Eventos, validações e armazenamento
+├── script.js         # Validações, eventos e armazenamento
 └── README.md
 ```
 
-## Como executar
+## Como visualizar
 
-O projeto utiliza arquivos estáticos e não exige instalação de dependências de backend.
+Não é necessário instalar dependências de backend ou configurar banco de dados.
 
-1. Clone o repositório:
-
+1. Baixe ou clone este repositório:
    ```bash
    git clone https://github.com/IgorOliveira334/estagio-dev.git
    ```
+2. Abra a pasta do projeto.
+3. Abra o arquivo `index.html` em um navegador. Também é possível usar a extensão Live Server no Visual Studio Code para executar os arquivos por um servidor local.
 
-2. Entre na pasta:
+A consulta de CEP depende de conexão com a internet e da disponibilidade da API ViaCEP. Os demais fluxos principais são executados no próprio navegador.
 
-   ```bash
-   cd estagio-dev
-   ```
+## Observações sobre dados e segurança
 
-3. Abra `index.html` no navegador (ou `home.html`). Para uma experiência de desenvolvimento mais prática, utilize um servidor local, como a extensão Live Server do Visual Studio Code.
+Este projeto é exclusivamente demonstrativo. Os dados de cadastro ficam no `localStorage` do navegador e a sessão simulada utiliza `sessionStorage`. Não existe autenticação em servidor, banco de dados remoto ou proteção real de páginas.
 
-A consulta de CEP exige conexão com a internet e depende da disponibilidade da API ViaCEP. O arquivo `index.html` é o ponto de entrada recomendado para publicação estática.
+**Não informe senhas reais nem dados pessoais sensíveis.** Armazenar senhas em `localStorage` não é seguro e não deve ser usado em aplicações de produção. Um sistema real precisaria de autenticação no servidor, armazenamento seguro de credenciais e controles adicionais de segurança.
 
-### Publicar com GitHub Pages
+## Competências demonstradas
 
-1. Abra **Settings** do repositório no GitHub.
-2. Entre em **Pages**.
-3. Em **Build and deployment**, selecione **Deploy from a branch**.
-4. Escolha a branch `main` e a pasta `/ (root)` e salve.
-5. Aguarde a publicação e use o endereço informado na seção **Pages**.
-
-Como o projeto é estático, não é necessário configurar um comando de build.
-
-## Armazenamento e segurança
-
-As informações de demonstração são armazenadas no `localStorage` do navegador. Isso significa que os dados permanecem no navegador e no dispositivo em que foram gravados; não existe, neste fluxo, autenticação centralizada em um servidor ou banco de dados remoto.
-
-**Não utilize senhas reais ou informações pessoais sensíveis.** O armazenamento de senhas em `localStorage` não é apropriado para autenticação de produção. Uma aplicação real deve validar credenciais no servidor, armazenar senhas com hash seguro e implementar gerenciamento de sessão e proteção contra ataques comuns.
-
-## Conceitos praticados
-
-- Estruturação semântica com HTML.
-- Estilização e organização de páginas com CSS.
-- Eventos e manipulação do DOM com JavaScript.
-- Validação de formulários.
+- Estruturação de páginas com HTML semântico.
+- Criação de layouts responsivos com CSS e Bootstrap.
+- Manipulação do DOM e tratamento de eventos com JavaScript.
+- Validação de formulários no navegador.
 - Consumo de uma API REST para consulta de CEP.
-- Persistência local com Web Storage API.
-- Organização de múltiplas páginas em um projeto Front-End.
+- Uso de Web Storage para persistência local.
+- Organização de um projeto Front-End com múltiplas páginas.
 
 ## Autor
 
@@ -99,4 +88,3 @@ As informações de demonstração são armazenadas no `localStorage` do navegad
 
 - [GitHub](https://github.com/IgorOliveira334)
 - [LinkedIn](https://www.linkedin.com/in/igor-oliveira-15b949320/)
-- [E-mail](mailto:igor.oliveira7780@gmail.com)
