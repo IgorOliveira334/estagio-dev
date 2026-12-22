@@ -277,3 +277,19 @@ button.btn:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* Refinamento visual do formulário de cadastro */
+:root { --ed-purple:#5b55e7; --ed-ink:#20213a; }
+body { background:radial-gradient(circle at 88% 10%,#e8e7ff 0,transparent 30%),linear-gradient(135deg,#f7f8ff,#f0f1fa); color:var(--ed-ink); }
+.container { width:min(1160px,94%); padding:clamp(20px,3.5vw,42px); border:1px solid #ececf7; border-radius:26px; box-shadow:0 22px 65px rgba(35,32,100,.11); }
+.container h1 { letter-spacing:-.04em; line-height:1.2; }
+.background { min-height:400px; }
+#formCadastro input { min-height:48px; padding:12px 14px; border:1px solid #e5e6f0; border-radius:11px; background:#fafaff; }
+#formCadastro input:focus { border-color:var(--ed-purple); background:#fff; box-shadow:0 0 0 4px rgba(91,85,231,.11); }
+#formCadastro input[readonly] { background:#f1f2fa; color:#6b6d80; }
+button.btn { min-height:50px; border-radius:12px; background:var(--ed-purple); box-shadow:0 10px 22px rgba(91,85,231,.18); font-weight:800; }
+button.btn:hover { background:#fff; }
+#logo img { width:145px; }
+.cadastro a,.termos a { color:var(--ed-purple); }
+@media(max-width:767px) { .container { margin:14px auto; } .background { min-height:210px; } }
