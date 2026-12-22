@@ -249,3 +249,9 @@ button.btn:hover { background:#fff; }
 #logo img { width:145px; }
 .cadastro a { color:var(--ed-purple); }
 @media(max-width:767px) { body { display:block; padding:8px 0; } .container { margin:14px auto; } .background { min-height:210px; } }
+
+
+/* Acessibilidade por teclado e conforto em telas touch */
+:where(a,button,input):focus-visible { outline:3px solid #24206f; outline-offset:3px; }
+@media (hover:none) { button.btn:hover { background:var(--ed-purple); } }
+@media (prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto!important; animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important; } }
