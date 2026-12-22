@@ -387,3 +387,9 @@ body { background: linear-gradient(135deg,#f7f8ff,#f0f1fa); }
  #barra-lateral #btnSair { width:min(100%,500px); margin:12px auto 0; }
  #main-content { max-width:none; }
 }
+
+
+/* Acessibilidade por teclado e interação em telas touch */
+:where(a,button,input,select,textarea,[tabindex]):focus-visible { outline:3px solid #24206f; outline-offset:3px; }
+@media (hover:none) { #main-content .card:hover { transform:none; } }
+@media (prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto!important; animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important; } }
