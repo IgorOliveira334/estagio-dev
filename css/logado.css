@@ -364,3 +364,26 @@ button:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* Refinamento visual da área de oportunidades */
+:root { --cor-principal:#5b55e7; --cor-principal-escura:#3933ad; --cor-fundo:#f5f6fc; }
+body { background: linear-gradient(135deg,#f7f8ff,#f0f1fa); }
+#barra-lateral { background: linear-gradient(160deg,#514bd3 0%,#716af5 100%); box-shadow: 12px 0 36px rgba(37,32,130,.12); }
+#barra-lateral .navbar-brand { padding: 8px 0 20px; }
+#barra-lateral .btn-custom { border: 1px solid rgba(255,255,255,.65); border-radius: 14px; box-shadow: 0 8px 18px rgba(37,32,130,.12); }
+#barra-lateral #btnSair { display:block; margin: auto 0 12px; border:1px solid rgba(255,255,255,.6); border-radius:12px; text-align:center; font-weight:800; }
+#main-content { max-width: 1200px; padding-top: clamp(28px,5vw,60px); padding-bottom:60px; }
+#main-content h1 { letter-spacing:-.04em; }
+#main-content > p { color:#686b82; }
+#main-content .card { border:1px solid #e8e9f5; border-radius:20px; padding:22px; box-shadow:0 12px 34px rgba(35,38,90,.06); transition:transform .22s ease,box-shadow .22s ease; }
+#main-content .card:hover { transform:translateY(-4px); box-shadow:0 20px 42px rgba(35,38,90,.11); }
+#main-content .card-title { letter-spacing:-.025em; }
+#main-content .subtitulo-empresa { color:#5b55e7; }
+#main-content .card a { border-radius:11px; box-shadow:0 8px 18px rgba(91,85,231,.16); }
+.pagination .page-link { border:1px solid #e3e4f2; }
+@media(max-width:991px) {
+ #barra-lateral { border-radius:0 0 24px 24px; box-shadow:0 12px 30px rgba(37,32,130,.12); }
+ #barra-lateral #btnSair { width:min(100%,500px); margin:12px auto 0; }
+ #main-content { max-width:none; }
+}
