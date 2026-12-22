@@ -393,3 +393,10 @@ body { background: linear-gradient(135deg,#f7f8ff,#f0f1fa); }
 :where(a,button,input,select,textarea,[tabindex]):focus-visible { outline:3px solid #24206f; outline-offset:3px; }
 @media (hover:none) { #main-content .card:hover { transform:none; } }
 @media (prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto!important; animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important; } }
+
+
+/* Identificação clara das oportunidades fictícias do portfólio */
+.vaga-demo { display:inline-flex; align-items:center; gap:8px; max-width:100%; padding:11px 14px; margin-top:8px; border:1px solid #dcdafd; border-radius:11px; background:#f1f0ff; color:#514bd3; font-size:14px; font-weight:800; line-height:1.45; }
+#main-content .card { min-width:0; }
+#main-content .card-body { overflow-wrap:anywhere; }
+@media(max-width:576px) { .vaga-demo { width:100%; justify-content:center; text-align:center; } }
