@@ -1,5 +1,20 @@
 
 document.addEventListener('DOMContentLoaded', function () {
+  // Proteção de navegação demonstrativa: a sessão dura até fechar a aba.
+  if (
+    document.body.dataset.protegida === 'true' &&
+    sessionStorage.getItem('estagioDevSessao') !== 'ativa'
+  ) {
+    window.location.replace('login.html');
+    return;
+  }
+
+  const botaoSair = document.getElementById('btnSair');
+  if (botaoSair) {
+    botaoSair.addEventListener('click', function () {
+      sessionStorage.removeItem('estagioDevSessao');
+    });
+  }
   const cepInput = document.getElementById('cep');
   const nomeInput = document.getElementById('nome');
   const sobrenomeInput = document.getElementById('sobrenome');
@@ -283,6 +298,7 @@ function logarUsuario(event) {
       usuario.email.toLowerCase() === email &&
       usuario.password === password
     ) {
+      sessionStorage.setItem('estagioDevSessao', 'ativa');
       window.location.href = 'logado.html';
       return;
     }
