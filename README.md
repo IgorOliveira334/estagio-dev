@@ -33,7 +33,7 @@ O projeto foi desenvolvido com HTML, CSS e JavaScript para praticar construção
 ## Estrutura do projeto
 
 ```text
-site-estagio-LocalStorage/
+estagio-dev/
 ├── css/              # Folhas de estilo das páginas
 ├── img/              # Imagens e recursos visuais
 ├── cadastro.html     # Formulário de cadastro
@@ -53,16 +53,16 @@ O projeto utiliza arquivos estáticos e não exige instalação de dependências
 1. Clone o repositório:
 
    ```bash
-   git clone https://github.com/IgorOliveira334/site-estagio-LocalStorage.git
+   git clone https://github.com/IgorOliveira334/estagio-dev.git
    ```
 
 2. Entre na pasta:
 
    ```bash
-   cd site-estagio-LocalStorage/site-estagio-LocalStorage-main
+   cd estagio-dev
    ```
 
-3. Abra `home.html` no navegador. Para uma experiência de desenvolvimento mais prática, utilize um servidor local, como a extensão Live Server do Visual Studio Code.
+3. Abra `index.html` no navegador (ou `home.html`). Para uma experiência de desenvolvimento mais prática, utilize um servidor local, como a extensão Live Server do Visual Studio Code.
 
 A consulta de CEP exige conexão com a internet e depende da disponibilidade da API ViaCEP.
 
