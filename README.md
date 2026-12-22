@@ -1,8 +1,8 @@
-# EstágioDev — Portal demonstrativo de estágio em TI
+# EstágioDev — Portal de oportunidades de estágio em TI
 
 O **EstágioDev** é um projeto de portfólio Front-End que apresenta a experiência visual de um portal de oportunidades de estágio na área de Tecnologia da Informação.
 
-A proposta é demonstrar a construção de uma aplicação web com múltiplas páginas, navegação, formulários, validações e interação com JavaScript. As vagas e o fluxo de acesso são ilustrativos: o projeto não realiza recrutamento nem recebe candidaturas reais.
+O projeto reúne páginas de apresentação, cadastro, login e consulta de vagas. Os anúncios exibidos foram incluídos a partir de oportunidades e links de empresas/portais de recrutamento; a disponibilidade pode mudar ou encerrar sem aviso. **O EstágioDev não é o responsável pelos processos seletivos e não recebe candidaturas.**
 
 ## Objetivos do projeto
 
@@ -12,16 +12,16 @@ A proposta é demonstrar a construção de uma aplicação web com múltiplas p�
 - Demonstrar persistência de dados no navegador.
 - Apresentar uma aplicação estática, simples de executar e revisar como projeto de portfólio.
 
-## Funcionalidades demonstrativas
+## Funcionalidades
 
 - Página inicial com apresentação do EstágioDev.
 - Cadastro de usuário com validação de campos e confirmação de senha.
 - Consulta de endereço pelo CEP usando a API ViaCEP.
 - Login simulado com dados armazenados no navegador.
-- Área de oportunidades com páginas de conteúdo ilustrativo.
+- Área de oportunidades dividida em três páginas, com links para anúncios e portais de recrutamento.
 - Exibição do nome cadastrado e encerramento da sessão demonstrativa.
 
-> **Importante:** as oportunidades são fictícias e não há envio de currículos ou candidaturas. O cadastro e o login existem apenas para demonstrar interações de Front-End.
+> **Atenção sobre as vagas:** os links levam aos sites externos indicados em cada anúncio. Antes de se candidatar, confira no portal de origem se a vaga continua aberta e confirme título, localidade, modalidade, bolsa/salário, horário, idade mínima e requisitos. Uma data exibida no projeto não garante que o processo seletivo ainda esteja recebendo candidaturas.
 
 ## Tecnologias e recursos
 
@@ -46,9 +46,9 @@ estagio-dev/
 ├── home.html         # Página inicial
 ├── cadastro.html     # Formulário de cadastro
 ├── login.html        # Tela de login
-├── logado.html       # Área demonstrativa de oportunidades
-├── logado2.html
-├── logado3.html
+├── logado.html       # Oportunidades — página 1
+├── logado2.html      # Oportunidades — página 2
+├── logado3.html      # Oportunidades — página 3
 ├── script.js         # Validações, eventos e armazenamento
 └── README.md
 ```
@@ -70,7 +70,7 @@ A consulta de CEP depende de conexão com a internet e da disponibilidade da API
 
 Este projeto é exclusivamente demonstrativo. Os dados de cadastro ficam no `localStorage` do navegador e a sessão simulada utiliza `sessionStorage`. Não existe autenticação em servidor, banco de dados remoto ou proteção real de páginas.
 
-**Não informe senhas reais nem dados pessoais sensíveis.** Armazenar senhas em `localStorage` não é seguro e não deve ser usado em aplicações de produção. Um sistema real precisaria de autenticação no servidor, armazenamento seguro de credenciais e controles adicionais de segurança.
+O formulário armazena dados informados no navegador, inclusive a senha de demonstração. **Use somente dados fictícios para testar: não informe senhas reais, documentos, endereço residencial ou outras informações pessoais.** Armazenar senhas em `localStorage` não é seguro e não deve ser usado em aplicações de produção. Um sistema real precisaria de autenticação no servidor, armazenamento seguro de credenciais e controles adicionais de segurança.
 
 ## Competências demonstradas
 
