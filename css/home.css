@@ -646,3 +646,10 @@ body { color: #20213a; background: var(--cor-fundo); }
  #conteudo-cinco { background-attachment: scroll; }
  #conteudo-cinco .row > div { border-right: 0; border-bottom: 1px solid rgba(255,255,255,.22); }
 }
+
+
+/* Acessibilidade e acabamento para dispositivos móveis */
+:where(a, button, input, select, textarea, [tabindex]):focus-visible { outline:3px solid #24206f; outline-offset:3px; }
+img { max-width:100%; height:auto; }
+@media (hover:none) { #conteudo-quatro .card:hover, #conteudo-seis .card:hover { transform:none; } }
+@media (prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto!important; animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important; } }
